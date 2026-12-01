@@ -1,5 +1,7 @@
 # Alchemia MD Shopify theme (clean Online Store 2.0 rebuild)
 
+> **Dec 2026:** start with `CLAUDE.md` in the repo root. The colours, fonts and design notes below are from October and are out of date; `docs/STYLE-RULES.md` is the current source of truth. The buy-box, Supr and settings notes below still apply.
+
 Build target Nov 1, 2026. Launch Jan 1, 2027. Store: alchemiamd. **Never publish from here. Reyshan publishes after sign-off.**
 
 ## Deploy to an unpublished theme
