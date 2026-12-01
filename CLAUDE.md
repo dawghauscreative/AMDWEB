@@ -5,8 +5,11 @@ Read this first in every session. It is how this site was built and how to chang
 ## What this is
 - Online Store 2.0 theme for **Alchemia MD** (dermatologist-formulated skin supplements by Dr. Mia Luna, MD).
 - Store: `zyeszp-qc.myshopify.com` (public domain alchemiamd.com). The store is password-protected until launch.
-- The live theme is connected to this repository through **Shopify's GitHub integration**. The connected branch is `main`.
-  **Every push to `main` goes live within about a minute.** There is no staging step, so check before you push.
+- The live theme is connected to this repository through **Shopify's GitHub integration**. The connected branch is
+  **`claude/alchemia-md-shopify-build-rqmk4u`**. Work on that branch and push to it.
+  **Every push to that branch goes live within about a minute.** There is no staging step, so check before you push.
+- `main` is a copy of the same site and does **not** go live. Only push to `main` if the Shopify theme is reconnected to it
+  (Online Store > Themes > Connect from GitHub); if that happens, update this line.
 - Folders Shopify reads: `assets/ config/ layout/ locales/ sections/ snippets/ templates/`.
   Shopify ignores `docs/`, `tools/`, `source-images/` and this file.
 
