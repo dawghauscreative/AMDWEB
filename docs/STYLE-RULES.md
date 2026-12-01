@@ -45,4 +45,4 @@ Paste this into any chat that writes or designs for Alchemia MD. It replaces the
 - Add the dagger (†) to any structure/function statement.
 - Always state that the supplements do not replace sunscreen or sun protection.
 - Star ratings only from real Judge.me reviews; never placeholder counts.
-- Free shipping threshold must match Shopify (currently $70).
+- Free shipping threshold must match Shopify (currently $75).

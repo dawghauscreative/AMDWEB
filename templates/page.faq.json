@@ -184,7 +184,7 @@
           "type": "item",
           "settings": {
             "question": "How much does shipping cost?",
-            "answer": "<p>In the United States, standard shipping is $8.00 on orders under $70 and free on orders of $70 or more. Express shipping is $15.00. International rates are calculated at checkout. See our <a href=\"/pages/shipping\">Shipping policy</a> for delivery times and the countries we ship to.</p>"
+            "answer": "<p>In the United States, standard shipping is $8.00 on orders under $75 and free on orders of $75 or more. Express shipping is $15.00. International rates are calculated at checkout. See our <a href=\"/pages/shipping\">Shipping policy</a> for delivery times and the countries we ship to.</p>"
           }
         },
         "q2": {
